@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🐼 Cổng Thông Tin Học Sinh - Trường THCS & THPT Cô Tô</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green-dark: #1b4332;
+      --green-main: #2d6a4f;
+      --green-medium: #40916c;
+      --green-light: #74c69d;
+      --green-pastel: #d8f3dc;
+      --green-bg: #f0fdf4;
+      --cream: #fefae0;
+      --text-dark: #1e293b;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--green-bg);
+      background-image:
+        radial-gradient(#95d5b2 1.2px, transparent 1.2px),
+        radial-gradient(#b7e4c7 1.2px, var(--green-bg) 1.2px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+      color: var(--text-dark);
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Hiệu ứng lá trúc rơi nhẹ nhàng */
+    .leaf {
+      position: fixed;
+      top: -10%;
+      font-size: 20px;
+      user-select: none;
+      pointer-events: none;
+      z-index: 999;
+      animation: fall linear infinite;
+      opacity: 0.75;
+    }
+    .leaf:nth-child(1) { left: 8%; animation-duration: 12s; animation-delay: 0s; }
+    .leaf:nth-child(2) { left: 28%; animation-duration: 15s; animation-delay: 3s; font-size: 16px; }
+    .leaf:nth-child(3) { left: 55%; animation-duration: 11s; animation-delay: 5s; }
+    .leaf:nth-child(4) { left: 78%; animation-duration: 14s; animation-delay: 2s; font-size: 18px; }
+    .leaf:nth-child(5) { left: 92%; animation-duration: 13s; animation-delay: 6s; }
+
+    @keyframes fall {
+      0% { transform: translateY(-10vh) rotate(0deg); }
+      1
